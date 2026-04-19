@@ -1,0 +1,18 @@
+# Claude Code
+CLAUDE.md
+.claude/
+
+# Pracovní podklady (nejsou součástí webu)
+O mně.txt
+Prompt.txt
+Brief.txt
+Zadání.txt
+Poznámky.md
+TODO.txt
+
+# Originální foto podklady — web servíruje kopie z assets/img/
+Martin Petula - foto/
+
+# OS
+.DS_Store
+Thumbs.db
